@@ -1,10 +1,14 @@
 {
+  "homepage": "https://Abuthahir-chalissery.github.io/Todo-List--React-",
   "name": "todo-app",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    
     "dev": "vite",
+    "predeploy":"npm run dev",
+    "deploy":"gh-pages -d dev",
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview"
